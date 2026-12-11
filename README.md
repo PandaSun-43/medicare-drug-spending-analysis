@@ -98,4 +98,4 @@ These two terms **sum exactly to ΔS** (up to machine precision). It is an accou
 
 CMS [Medicare Part D Spending by Drug](https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-spending-by-drug/medicare-part-d-spending-by-drug), [Methodology](https://data.cms.gov/sites/default/files/2026-06/d7e0a571-9d08-40ec-8278-1b2300f59424/DSD_PTD_RY26_20260603_Methodology_WDDSE_508.pdf), and [Data Dictionary](https://data.cms.gov/sites/default/files/2026-06/Medicare%20Part%20D%20Spending%20by%20Drug%20Data%20Dictionary%2020260603_508.pdf).
 
-**Author:** Yiwen Hu · December 2026 · Educational portfolio analysis, not commissioned HEOR research.
+December 2026 · Educational portfolio analysis, not commissioned HEOR research.
